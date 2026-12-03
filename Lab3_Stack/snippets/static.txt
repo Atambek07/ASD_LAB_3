@@ -1,0 +1,15 @@
+struct Element {
+    int key;      // уникальный ключ элемента
+    int value;    // значение элемента
+};
+
+class StaticStack {
+public:
+    StaticStack() : top_(-1), nextKey_(1) {}
+    // основные операции класса описаны в разделе 6.2
+private:
+    static const int MAX_SIZE = 10;   // ёмкость стека
+    Element data_[MAX_SIZE];          // массив элементов
+    int top_;                         // индекс вершины, -1 — стек пуст
+    int nextKey_;                     // следующий свободный уникальный ключ
+};

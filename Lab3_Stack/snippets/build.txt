@@ -1,0 +1,4 @@
+g++ -std=c++17 -Wall -Wextra -Wpedantic dynamic_stack.cpp -o dynamic_stack
+g++ -std=c++17 -Wall -Wextra -Wpedantic static_stack.cpp  -o static_stack
+g++ -std=c++17 -Wall -Wextra -Wpedantic -fsanitize=address,undefined dynamic_stack.cpp -o dynamic_stack_asan
+g++ -std=c++17 -Wall -Wextra -Wpedantic -fsanitize=address,undefined static_stack.cpp  -o static_stack_asan
